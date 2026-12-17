@@ -171,6 +171,57 @@ ffmpeg -i out/promo.mp4 -af volumedetect -f null -
 
 For the vertical cut, keep essential content out of the top 160 pixels and the bottom 300 pixels, where the Reels and TikTok interfaces draw their own buttons and captions.
 
+## Overlaying animation on a talking head video
+
+The reference style for this project has the author talking on camera, with animated graphics appearing beside and over the footage. There are two ways to build that, and the first one is usually better.
+
+### Option A, composite inside Remotion, no alpha needed
+
+Put the talking head footage in `public/`, render it as the bottom layer, and draw the animated components on top in the same composition. One render, one MP4, perfect sync, no alpha channel involved.
+
+```tsx
+import {AbsoluteFill, OffthreadVideo, staticFile} from 'remotion';
+
+export const TalkingPromo: React.FC = () => (
+  <AbsoluteFill>
+    <OffthreadVideo src={staticFile('talking.mp4')} />
+    {/* animated cards, counters, lower thirds, captions go here,
+        cued to the same word timestamps as before */}
+  </AbsoluteFill>
+);
+```
+
+The workflow does not change. Extract the audio from the talking video, align it with `align.py`, and cue the graphics to the author's real words. Design for the footage, keep the face clear, put cards on the empty side of the frame, use semi transparent card backgrounds so the footage shows through a little, and keep captions in a safe area. A common layout is the author full frame with graphics on one side, or the author shrunk into a rounded rectangle or circle in a corner while the animation takes the rest of the frame. Both are just CSS positioning in Remotion.
+
+### Option B, export a transparent overlay for a video editor
+
+Use this when the final edit happens in Premiere, DaVinci Resolve, Final Cut or CapCut, and the animation should be a separate track above the footage. An MP4 with H.264 cannot carry an alpha channel, so the exported promo from this project has no transparency, and lowering its opacity in an editor only makes the whole rectangle translucent, background included.
+
+For a real alpha overlay, two things must change together:
+
+1. The composition must actually be transparent. Remove the opaque background component, in this project that is the `Background` component in `src/Promo.tsx`, and keep only the cards, text and graphics you want above the footage. Check with the checkerboard toggle in Remotion Studio.
+2. Render with an alpha capable codec, PNG frames, and an alpha pixel format.
+
+For video editors, ProRes 4444 in a `.mov` file, best quality, large files:
+
+```bash
+npx remotion render src/index.ts PromoOverlay out/overlay.mov --image-format=png --pixel-format=yuva444p10le --codec=prores --prores-profile=4444
+```
+
+For the web, VP9 in a `.webm` file, smaller, supported by Chrome and Firefox:
+
+```bash
+npx remotion render src/index.ts PromoOverlay out/overlay.webm --image-format=png --pixel-format=yuva420p --codec=vp9
+```
+
+Then place the overlay file on the track above the talking footage in your editor, and align its start with the moment the speech starts. Verify the alpha survived with ffprobe, the pixel format should contain an `a`, for example `yuva444p10le` or `yuva420p`:
+
+```bash
+ffprobe -v error -select_streams v:0 -show_entries stream=pix_fmt out/overlay.mov
+```
+
+If the overlay shows a black background in the editor, one of the three settings was missed, the composition still paints a background, the frames were JPEG instead of PNG, or the codec was H.264. See the Remotion documentation on transparent videos, https://www.remotion.dev/docs/transparent-videos.
+
 ## Step 7, publish
 
 The `copy/` folder has ready to post Italian text for Instagram, TikTok, Facebook, YouTube and X, plus the `.srt` subtitles. Update the counts in the copy, the video and the subtitles together, they drift apart easily. Write copy with commas instead of long dashes, it reads more human.

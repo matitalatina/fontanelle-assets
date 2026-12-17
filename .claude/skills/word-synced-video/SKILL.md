@@ -39,3 +39,4 @@ The voice is the clock. Synthesize or record the voiceover first, extract word l
 - Everything is a pure function of `useCurrentFrame()`. There is no timeline editor, the code is the timeline.
 - `Audio` and `Img` load from `public/` through `staticFile()`. Keep the music bed low, around volume 0.22 here, so every word stays clear.
 - Also install the official Remotion agent skill for API depth, `npx remotion skills add`.
+- Talking head overlays. Prefer compositing inside Remotion, footage as the bottom layer with `OffthreadVideo`, graphics cued to the aligned speech on top, one MP4 out. For an editor overlay, the composition must have no opaque background, and the render must use PNG frames with an alpha codec, ProRes 4444 `.mov` for editors or VP9 `.webm` for the web. H.264 MP4 has no alpha channel. Details and commands are in the guide.
