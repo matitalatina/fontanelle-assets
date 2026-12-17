@@ -1,0 +1,582 @@
+[
+ {
+  "text": "ai",
+  "start": 0.0,
+  "end": 0.7
+ },
+ {
+  "text": "sete",
+  "start": 0.7,
+  "end": 1.2
+ },
+ {
+  "text": "sei",
+  "start": 1.42,
+  "end": 1.5
+ },
+ {
+  "text": "imbici",
+  "start": 1.5,
+  "end": 1.98
+ },
+ {
+  "text": "o",
+  "start": 1.98,
+  "end": 2.24
+ },
+ {
+  "text": "in",
+  "start": 2.24,
+  "end": 2.42
+ },
+ {
+  "text": "giro",
+  "start": 2.42,
+  "end": 2.6
+ },
+ {
+  "text": "con",
+  "start": 2.6,
+  "end": 2.74
+ },
+ {
+  "text": "i",
+  "start": 2.74,
+  "end": 2.84
+ },
+ {
+  "text": "bambini",
+  "start": 2.84,
+  "end": 3.26
+ },
+ {
+  "text": "in",
+  "start": 3.64,
+  "end": 3.74
+ },
+ {
+  "text": "italia",
+  "start": 3.74,
+  "end": 3.98
+ },
+ {
+  "text": "l",
+  "start": 3.98,
+  "end": 4.44
+ },
+ {
+  "text": "acqua",
+  "start": 4.44,
+  "end": 4.6
+ },
+ {
+  "text": "potabile",
+  "start": 4.6,
+  "end": 4.98
+ },
+ {
+  "text": "gratuita",
+  "start": 4.98,
+  "end": 5.54
+ },
+ {
+  "text": "e",
+  "start": 5.54,
+  "end": 5.68
+ },
+ {
+  "text": "piu",
+  "start": 5.68,
+  "end": 5.92
+ },
+ {
+  "text": "vicina",
+  "start": 5.92,
+  "end": 6.28
+ },
+ {
+  "text": "di",
+  "start": 6.28,
+  "end": 6.4
+ },
+ {
+  "text": "quanto",
+  "start": 6.4,
+  "end": 6.6
+ },
+ {
+  "text": "pensi",
+  "start": 6.6,
+  "end": 7.18
+ },
+ {
+  "text": "fontanelle",
+  "start": 7.66,
+  "end": 8.02
+ },
+ {
+  "text": "italia",
+  "start": 8.02,
+  "end": 8.4
+ },
+ {
+  "text": "ti",
+  "start": 8.4,
+  "end": 8.64
+ },
+ {
+  "text": "mostra",
+  "start": 8.64,
+  "end": 8.88
+ },
+ {
+  "text": "oltre",
+  "start": 8.88,
+  "end": 9.26
+ },
+ {
+  "text": "seventy-one",
+  "start": 9.26,
+  "end": 9.88
+ },
+ {
+  "text": "thousand",
+  "start": 9.88,
+  "end": 10.28
+ },
+ {
+  "text": "fontanelle",
+  "start": 10.28,
+  "end": 10.98
+ },
+ {
+  "text": "per",
+  "start": 10.98,
+  "end": 11.34
+ },
+ {
+  "text": "riempire",
+  "start": 11.34,
+  "end": 11.84
+ },
+ {
+  "text": "la",
+  "start": 11.84,
+  "end": 11.98
+ },
+ {
+  "text": "borraccia",
+  "start": 11.98,
+  "end": 12.42
+ },
+ {
+  "text": "ovunque",
+  "start": 12.42,
+  "end": 12.96
+ },
+ {
+  "text": "tu",
+  "start": 12.96,
+  "end": 13.1
+ },
+ {
+  "text": "sia",
+  "start": 13.1,
+  "end": 13.38
+ },
+ {
+  "text": "apri",
+  "start": 14.04,
+  "end": 14.18
+ },
+ {
+  "text": "la",
+  "start": 14.18,
+  "end": 14.3
+ },
+ {
+  "text": "mappa",
+  "start": 14.3,
+  "end": 14.68
+ },
+ {
+  "text": "cerca",
+  "start": 14.96,
+  "end": 15.08
+ },
+ {
+  "text": "una",
+  "start": 15.08,
+  "end": 15.3
+ },
+ {
+  "text": "citta",
+  "start": 15.3,
+  "end": 15.74
+ },
+ {
+  "text": "o",
+  "start": 15.74,
+  "end": 15.92
+ },
+ {
+  "text": "una",
+  "start": 15.92,
+  "end": 16.08
+ },
+ {
+  "text": "via",
+  "start": 16.08,
+  "end": 16.36
+ },
+ {
+  "text": "attiva",
+  "start": 16.72,
+  "end": 16.94
+ },
+ {
+  "text": "la",
+  "start": 16.94,
+  "end": 17.04
+ },
+ {
+  "text": "posizione",
+  "start": 17.04,
+  "end": 17.5
+ },
+ {
+  "text": "e",
+  "start": 17.5,
+  "end": 18.04
+ },
+ {
+  "text": "trova",
+  "start": 18.04,
+  "end": 18.26
+ },
+ {
+  "text": "subito",
+  "start": 18.26,
+  "end": 18.74
+ },
+ {
+  "text": "la",
+  "start": 18.74,
+  "end": 18.84
+ },
+ {
+  "text": "fontanella",
+  "start": 18.84,
+  "end": 19.26
+ },
+ {
+  "text": "piu",
+  "start": 19.26,
+  "end": 19.54
+ },
+ {
+  "text": "vicina",
+  "start": 19.54,
+  "end": 20.06
+ },
+ {
+  "text": "e",
+  "start": 20.6,
+  "end": 20.66
+ },
+ {
+  "text": "non",
+  "start": 20.66,
+  "end": 20.8
+ },
+ {
+  "text": "solo",
+  "start": 20.8,
+  "end": 21.04
+ },
+ {
+  "text": "acqua",
+  "start": 21.04,
+  "end": 21.46
+ },
+ {
+  "text": "sulla",
+  "start": 21.72,
+  "end": 21.86
+ },
+ {
+  "text": "stessa",
+  "start": 21.86,
+  "end": 22.14
+ },
+ {
+  "text": "mappa",
+  "start": 22.14,
+  "end": 22.48
+ },
+ {
+  "text": "trovi",
+  "start": 22.48,
+  "end": 22.78
+ },
+ {
+  "text": "anche",
+  "start": 22.78,
+  "end": 23.08
+ },
+ {
+  "text": "bagni",
+  "start": 23.08,
+  "end": 23.42
+ },
+ {
+  "text": "pubblici",
+  "start": 23.42,
+  "end": 24.02
+ },
+ {
+  "text": "parcheggi",
+  "start": 24.24,
+  "end": 24.58
+ },
+ {
+  "text": "per",
+  "start": 24.58,
+  "end": 24.74
+ },
+ {
+  "text": "biciclette",
+  "start": 24.74,
+  "end": 25.44
+ },
+ {
+  "text": "e",
+  "start": 25.44,
+  "end": 25.78
+ },
+ {
+  "text": "parchi",
+  "start": 25.78,
+  "end": 26.04
+ },
+ {
+  "text": "giochi",
+  "start": 26.04,
+  "end": 26.46
+ },
+ {
+  "text": "pensati",
+  "start": 26.84,
+  "end": 27.12
+ },
+ {
+  "text": "per",
+  "start": 27.12,
+  "end": 27.34
+ },
+ {
+  "text": "ciclisti",
+  "start": 27.34,
+  "end": 27.88
+ },
+ {
+  "text": "e",
+  "start": 27.88,
+  "end": 27.98
+ },
+ {
+  "text": "famiglie",
+  "start": 27.98,
+  "end": 28.42
+ },
+ {
+  "text": "e",
+  "start": 28.56,
+  "end": 29.14
+ },
+ {
+  "text": "gratis",
+  "start": 29.14,
+  "end": 29.74
+ },
+ {
+  "text": "ti",
+  "start": 29.92,
+  "end": 29.98
+ },
+ {
+  "text": "aiuta",
+  "start": 29.98,
+  "end": 30.2
+ },
+ {
+  "text": "a",
+  "start": 30.2,
+  "end": 30.34
+ },
+ {
+  "text": "usare",
+  "start": 30.34,
+  "end": 30.58
+ },
+ {
+  "text": "meno",
+  "start": 30.58,
+  "end": 30.84
+ },
+ {
+  "text": "plastica",
+  "start": 30.84,
+  "end": 31.44
+ },
+ {
+  "text": "e",
+  "start": 31.44,
+  "end": 31.96
+ },
+ {
+  "text": "i",
+  "start": 31.96,
+  "end": 32.1
+ },
+ {
+  "text": "dati",
+  "start": 32.1,
+  "end": 32.3
+ },
+ {
+  "text": "di",
+  "start": 32.3,
+  "end": 32.42
+ },
+ {
+  "text": "open",
+  "start": 32.42,
+  "end": 32.58
+ },
+ {
+  "text": "street",
+  "start": 32.58,
+  "end": 32.86
+ },
+ {
+  "text": "map",
+  "start": 32.86,
+  "end": 33.14
+ },
+ {
+  "text": "vengono",
+  "start": 33.14,
+  "end": 33.6
+ },
+ {
+  "text": "aggiornati",
+  "start": 33.6,
+  "end": 34.0
+ },
+ {
+  "text": "costantemente",
+  "start": 34.0,
+  "end": 34.92
+ },
+ {
+  "text": "la",
+  "start": 35.56,
+  "end": 35.62
+ },
+ {
+  "text": "prossima",
+  "start": 35.62,
+  "end": 35.96
+ },
+ {
+  "text": "volta",
+  "start": 35.96,
+  "end": 36.14
+ },
+ {
+  "text": "che",
+  "start": 36.14,
+  "end": 36.32
+ },
+ {
+  "text": "hai",
+  "start": 36.32,
+  "end": 36.42
+ },
+ {
+  "text": "sete",
+  "start": 36.42,
+  "end": 36.86
+ },
+ {
+  "text": "non",
+  "start": 37.14,
+  "end": 37.22
+ },
+ {
+  "text": "comprare",
+  "start": 37.22,
+  "end": 37.6
+ },
+ {
+  "text": "una",
+  "start": 37.6,
+  "end": 37.78
+ },
+ {
+  "text": "bottiglia",
+  "start": 37.78,
+  "end": 38.32
+ },
+ {
+  "text": "apri",
+  "start": 38.78,
+  "end": 39.0
+ },
+ {
+  "text": "fontanelle",
+  "start": 39.0,
+  "end": 39.52
+ },
+ {
+  "text": "italia",
+  "start": 39.52,
+  "end": 39.82
+ },
+ {
+  "text": "com",
+  "start": 39.82,
+  "end": 40.54
+ },
+ {
+  "text": "e",
+  "start": 40.54,
+  "end": 40.76
+ },
+ {
+  "text": "bevi",
+  "start": 40.76,
+  "end": 41.06
+ },
+ {
+  "text": "gratis",
+  "start": 41.06,
+  "end": 41.6
+ },
+ {
+  "text": "ovunque",
+  "start": 41.6,
+  "end": 42.3
+ },
+ {
+  "text": "tu",
+  "start": 42.3,
+  "end": 42.44
+ },
+ {
+  "text": "sia",
+  "start": 42.44,
+  "end": 42.7
+ }
+]

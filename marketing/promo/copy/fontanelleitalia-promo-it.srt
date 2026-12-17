@@ -1,0 +1,35 @@
+1
+00:00:00,400 --> 00:00:03,600
+Hai sete, sei in bici o in giro con i bambini?
+
+2
+00:00:03,733 --> 00:00:07,533
+In Italia l'acqua potabile gratuita è più vicina di quanto pensi.
+
+3
+00:00:07,667 --> 00:00:13,900
+Fontanelle Italia ti mostra oltre 71.000 fontanelle, per riempire la borraccia ovunque.
+
+4
+00:00:14,033 --> 00:00:20,467
+Apri la mappa, cerca una città, attiva la posizione e trova la più vicina.
+
+5
+00:00:20,600 --> 00:00:28,867
+E non solo acqua: anche bagni, parcheggi bici e parchi giochi.
+
+6
+00:00:29,000 --> 00:00:35,367
+È gratis, usi meno plastica, dati OpenStreetMap sempre aggiornati.
+
+7
+00:00:35,500 --> 00:00:38,633
+La prossima volta che hai sete, non comprare una bottiglia:
+
+8
+00:00:38,767 --> 00:00:40,633
+apri fontanelleitalia.com
+
+9
+00:00:40,767 --> 00:00:43,500
+e bevi gratis, ovunque tu sia!
