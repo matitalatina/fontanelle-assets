@@ -2,6 +2,8 @@
 
 A 45 second promotional video in Italian for [fontanelleitalia.com](https://fontanelleitalia.com), built with [Remotion](https://www.remotion.dev), so every scene is a React component and every animation is cued to a spoken word.
 
+To create another video like this one, follow [GUIDE.md](GUIDE.md), the step by step guide covering the script, the voice model, word timestamps, Remotion, verification, publishing, and the agent skill included in this repository.
+
 The story is water first. Drinking fountains are the core promise, and the other points of interest, public toilets, bicycle parking and playgrounds, arrive later as an explicit bonus with the line "E non solo acqua". The visuals use the site palette, dark navy background, electric cyan primary, and the category colors and FontAwesome icons from the map.
 
 ## Render
