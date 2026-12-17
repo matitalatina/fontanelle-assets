@@ -181,7 +181,7 @@ You do not strictly need a skill. A capable agent with shell access can do this 
 
 A skill still helps a lot, for three reasons. It stops the agent from hardcoding seconds instead of cueing to words. It carries the hard won lessons, dwell time, the `amix` pause bug, wave crop, logo padding, so they are not relearned by shipping them again. And it makes the agent verify, stills before render, transcript read back, loudness check, instead of declaring success after a render command exits.
 
-This repository includes a ready made skill for Claude Code style harnesses at `.claude/skills/word-synced-video/SKILL.md`, at the repository root. If your harness reads project skills from `.claude/skills`, it will pick it up automatically when you work in this repo. If your harness uses a different location, copy that folder there, the content is plain Markdown with no harness specific syntax beyond the front matter name and description.
+This repository includes a ready made skill at the repository root, in both locations harnesses look for. OpenCode finds it at `.opencode/skills/word-synced-video/SKILL.md`, and it also reads the compatibility path `.claude/skills/word-synced-video/SKILL.md`, which is where Claude Code looks. The two copies are identical, keep them in sync when you edit one. An `AGENTS.md` at the repository root points every harness at this guide and at the skill, which helps even when skill discovery is disabled. If your harness uses a different location, copy that folder there, the content is plain Markdown with no harness specific syntax beyond the front matter name and description.
 
 Remotion also publishes an official skill for agents, which teaches the library APIs in depth. Install it alongside the project skill:
 
