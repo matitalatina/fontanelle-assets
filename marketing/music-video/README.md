@@ -13,7 +13,7 @@ marketing/music-video/
   assets/    the faucet logo rasterized from the site icon
   publish/   the YouTube thumbnail
   render/    the scripts
-  renders/   the final MP4 (not committed, see below)
+  renders/   the final MP4s (the master is not committed, the web version is)
   work/      generated files: decoded wav, analysis.npz, preview stills (not committed)
 ```
 
@@ -31,7 +31,15 @@ python render/render.py --preview 35,66,105   # quick PNG stills in work/preview
 python render/make_thumbnail.py              # rebuilds publish/thumbnail.png
 ```
 
-`renders/Fontanelle Italia - Bevi Gratis.mp4` is a 1080p30 H.264/AAC file of about 220 MB, above GitHub's file size limit, so it is gitignored. Upload it to YouTube or attach it to a release.
+The master `renders/Fontanelle Italia - Bevi Gratis.mp4` is a 1080p30 H.264/AAC file of about 220 MB, above GitHub's file size limit, so it is gitignored. Upload it to YouTube or attach it to a release. A compressed web copy, `renders/Fontanelle Italia - Bevi Gratis (web 1080p).mp4`, is committed instead (89 MB, 2.9 Mbps video, SSIM 0.99 against the master).
+
+To rebuild the web copy from the master:
+
+```bash
+ffmpeg -i master.mp4 -c:v libx264 -preset slow -b:v 2900k -x264-params aq-mode=3 -pass 1 -passlogfile x264pass -an -f null /dev/null
+ffmpeg -i master.mp4 -c:v libx264 -preset slow -b:v 2900k -x264-params aq-mode=3 -pass 2 -passlogfile x264pass \
+  -pix_fmt yuv420p -c:a aac -b:a 160k -movflags +faststart "Fontanelle Italia - Bevi Gratis (web 1080p).mp4"
+```
 
 ## How it works
 
