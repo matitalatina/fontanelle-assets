@@ -1,0 +1,300 @@
+1
+00:00:01,565 --> 00:00:01,565
+[Intro Chant]
+
+2
+00:00:01,565 --> 00:00:04,755
+Fontanelle Italia, fontanelle Italia
+
+3
+00:00:04,755 --> 00:00:08,179
+Hai sete, bevi gratis
+
+4
+00:00:08,179 --> 00:00:11,387
+Fontanelle Italia, fontanelle Italia
+
+5
+00:00:11,387 --> 00:00:21,387
+La mappa ti disseta
+
+6
+00:00:28,994 --> 00:00:28,994
+[Verse 1]
+
+7
+00:00:28,994 --> 00:00:32,257
+Borraccia vuota in mezzo alla città
+
+8
+00:00:32,257 --> 00:00:35,534
+Il sole picchia, dove si va
+
+9
+00:00:35,534 --> 00:00:38,759
+Apri la mappa, guarda un po' qua
+
+10
+00:00:38,759 --> 00:00:42,148
+La fontanella è già più in là
+
+11
+00:00:42,148 --> 00:00:45,352
+A Roma canta il nasone
+
+12
+00:00:45,352 --> 00:00:48,647
+A Milano la vedovella
+
+13
+00:00:48,647 --> 00:00:51,093
+Acqua fresca in ogni zona
+
+14
+00:00:51,093 --> 00:00:55,461
+La sete scappa via
+
+15
+00:00:55,461 --> 00:00:55,461
+[Pre-Chorus]
+
+16
+00:00:55,461 --> 00:00:57,152
+Non comprare la bottiglia
+
+17
+00:00:57,152 --> 00:00:58,679
+Non buttare la plastica
+
+18
+00:00:58,679 --> 00:01:00,833
+C'è una fonte in ogni via
+
+19
+00:01:00,833 --> 00:01:04,777
+Che ti aspetta già
+
+20
+00:01:04,777 --> 00:01:04,777
+[Chorus]
+
+21
+00:01:04,777 --> 00:01:06,944
+Fontanelle Italia punto com
+
+22
+00:01:06,944 --> 00:01:08,293
+Bevi gratis, bevi bene
+
+23
+00:01:08,293 --> 00:01:09,987
+Fontanelle Italia punto com
+
+24
+00:01:09,987 --> 00:01:11,556
+La sete fa le valigie e va
+
+25
+00:01:11,556 --> 00:01:13,506
+Fontanelle Italia punto com
+
+26
+00:01:13,506 --> 00:01:14,827
+Dalle Alpi fino al mare
+
+27
+00:01:14,827 --> 00:01:16,688
+Fontanelle Italia punto com
+
+28
+00:01:16,688 --> 00:01:20,646
+Cantala e fai bere la città
+
+29
+00:01:20,646 --> 00:01:23,625
+Cantala e fai bere la città
+
+30
+00:01:23,625 --> 00:01:33,625
+Cantala e fai bere la città
+
+31
+00:01:43,699 --> 00:01:43,699
+[Instrumental Drop]
+
+32
+00:01:43,699 --> 00:01:43,699
+[Verse 2]
+
+33
+00:01:43,699 --> 00:01:45,154
+In bici sotto il sole
+
+34
+00:01:45,154 --> 00:01:46,773
+Con i bimbi al parco giochi
+
+35
+00:01:46,773 --> 00:01:48,318
+Bagni pubblici e parcheggi
+
+36
+00:01:48,318 --> 00:01:50,133
+Sono il bonus della mappa
+
+37
+00:01:50,133 --> 00:01:51,975
+Chi passa la segnala
+
+38
+00:01:51,975 --> 00:01:52,795
+Chi beve la aggiorna
+
+39
+00:01:52,795 --> 00:01:54,800
+OpenStreetMap ci mette i punti
+
+40
+00:01:54,800 --> 00:01:56,438
+E la città si disseta
+
+41
+00:01:56,438 --> 00:01:56,438
+[Pre-Chorus]
+
+42
+00:01:56,438 --> 00:01:59,342
+Se ne manca una in strada
+
+43
+00:01:59,342 --> 00:02:02,698
+Segnalala, dai una mano
+
+44
+00:02:02,698 --> 00:02:05,875
+Domani sulla mappa
+
+45
+00:02:05,875 --> 00:02:09,655
+Ci sarà anche la tua
+
+46
+00:02:09,655 --> 00:02:09,655
+[Chorus]
+
+47
+00:02:09,655 --> 00:02:11,808
+Fontanelle Italia punto com
+
+48
+00:02:11,808 --> 00:02:13,139
+Bevi gratis, bevi bene
+
+49
+00:02:13,139 --> 00:02:14,797
+Fontanelle Italia punto com
+
+50
+00:02:14,797 --> 00:02:16,356
+La sete fa le valigie e va
+
+51
+00:02:16,356 --> 00:02:18,204
+Fontanelle Italia punto com
+
+52
+00:02:18,204 --> 00:02:19,562
+Dalle Alpi fino al mare
+
+53
+00:02:19,562 --> 00:02:21,468
+Fontanelle Italia punto com
+
+54
+00:02:21,468 --> 00:02:31,468
+Cantala e fai bere la città
+
+55
+00:02:42,600 --> 00:02:42,600
+[Instrumental Drop]
+
+56
+00:02:42,600 --> 00:02:42,600
+[Bridge Chant]
+
+57
+00:02:42,600 --> 00:02:44,240
+Nasone, vedovella
+
+58
+00:02:44,240 --> 00:02:45,769
+Borraccia, fontanella
+
+59
+00:02:45,769 --> 00:02:47,462
+Trevi beve da sempre
+
+60
+00:02:47,462 --> 00:02:51,553
+La mappa è nella mente
+
+61
+00:02:51,553 --> 00:02:51,553
+[Final Chorus]
+
+62
+00:02:51,553 --> 00:02:53,648
+Fontanelle Italia punto com
+
+63
+00:02:53,648 --> 00:02:54,936
+Bevi gratis, bevi bene
+
+64
+00:02:54,936 --> 00:02:56,650
+Fontanelle Italia punto com
+
+65
+00:02:56,650 --> 00:02:58,130
+La sete fa le valigie e va
+
+66
+00:02:58,130 --> 00:03:00,026
+Fontanelle Italia punto com
+
+67
+00:03:00,026 --> 00:03:01,331
+Dalle Alpi fino al mare
+
+68
+00:03:01,331 --> 00:03:03,232
+Fontanelle Italia punto com
+
+69
+00:03:03,232 --> 00:03:11,619
+Cantala e fai bere la città
+
+70
+00:03:11,619 --> 00:03:11,619
+[Outro Chant]
+
+71
+00:03:11,619 --> 00:03:14,674
+Fontanelle Italia, fontanelle Italia
+
+72
+00:03:14,674 --> 00:03:17,956
+Hai sete, bevi gratis
+
+73
+00:03:17,956 --> 00:03:21,066
+Fontanelle Italia, fontanelle Italia
+
+74
+00:03:21,066 --> 00:03:23,574
+La mappa ti disseta
+
+75
+00:03:23,574 --> 00:03:28,388
+[Outro Instrumental Drop]
+
